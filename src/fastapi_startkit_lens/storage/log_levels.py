@@ -1,0 +1,1 @@
+LEVELS = ("DEBUG", "INFO", "WARNING", "ERROR")

@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "jsx": "preserve",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@lens/*": ["src/fastapi_startkit_lens/resources/js/*"]
+    }
+  },
+  "include": [
+    "src/fastapi_startkit_lens/resources/js/**/*.ts",
+    "src/fastapi_startkit_lens/resources/js/**/*.vue",
+    "vite.config.ts"
+  ]
+}
