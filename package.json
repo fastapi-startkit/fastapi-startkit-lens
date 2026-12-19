@@ -8,6 +8,7 @@
   "scripts": {
     "build": "vite build",
     "dev": "vite build --watch",
+    "test:js": "node --test 'tests/*.test.mjs'",
     "types:check": "vue-tsc --noEmit"
   },
   "dependencies": {
